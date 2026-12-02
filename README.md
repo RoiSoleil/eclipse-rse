@@ -1,5 +1,9 @@
 # <img src="docs/logo.png" width="32" align="top" alt=""> Remote System Explorer (RSE) for current Eclipse releases
 
+<!-- bmc-badge:start -->
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/heliosgillr)
+<!-- bmc-badge:end -->
+
 [![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/RoiSoleil/eclipse-rse/build.yml)](https://github.com/RoiSoleil/eclipse-rse/actions/workflows/build.yml)
 [![GitHub](https://img.shields.io/github/license/RoiSoleil/eclipse-rse)](LICENSE)
 
